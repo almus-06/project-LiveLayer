@@ -1,4 +1,4 @@
-# Live Layer
+# Live Layer 
 
 **Transform your favorite videos into minimal live wallpapers.**
 
